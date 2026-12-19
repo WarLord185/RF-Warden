@@ -1,0 +1,7 @@
+build/
+sdkconfig
+sdkconfig.old
+tests/test_runner
+tests/test_app_runner
+*.LOG
+__pycache__/
